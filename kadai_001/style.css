@@ -1,0 +1,295 @@
+/* ===========================
+   リセット・基本スタイル
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 18px;
+  color: #000000;
+  background-color: #ffffff;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ===========================
+   共通
+=========================== */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 48px;
+  text-align: center;
+}
+
+/* ===========================
+   ヘッダー / ナビゲーション
+=========================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  z-index: 100;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.nav-link {
+  font-size: 34px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.nav-link:hover {
+  opacity: 0.6;
+}
+
+/* ===========================
+   ヒーローセクション
+=========================== */
+.hero {
+  margin-top: 85px; /* headerの高さ分 */
+}
+
+.hero-image {
+  width: 100%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  background-color: #cccccc;
+}
+
+/* ===========================
+   Aboutセクション
+=========================== */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.about-image img {
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%;
+  background-color: #cccccc;
+}
+
+.about-name {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ===========================
+   Skillsセクション
+=========================== */
+.skills {
+  background-color: #f9f9f9;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.skill-item {
+  text-align: center;
+}
+
+.skill-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+  background-color: #eeeeee;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.skill-name {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* ===========================
+   Worksセクション
+=========================== */
+.works-list {
+  display: flex;
+  gap: 30px;
+}
+
+.work-item {
+  flex: 1;
+}
+
+.work-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: #cccccc;
+  margin-bottom: 12px;
+}
+
+.work-title {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* ===========================
+   Contactセクション
+=========================== */
+.contact {
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.contact-text {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.contact-email {
+  font-size: 18px;
+  font-weight: 500;
+  border-bottom: 1px solid #000000;
+  padding-bottom: 2px;
+  transition: opacity 0.2s;
+}
+
+.contact-email:hover {
+  opacity: 0.6;
+}
+
+/* ===========================
+   フッター
+=========================== */
+.footer {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.copyright {
+  font-size: 18px;
+}
+
+/* ===========================
+   メディアクエリ（スマートフォン）
+=========================== */
+@media (max-width: 767px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  /* ナビゲーション */
+  .nav {
+    padding: 0 20px;
+  }
+
+  .nav-list {
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .nav-link {
+    font-size: 20px;
+  }
+
+  /* ヒーロー */
+  .hero-image img {
+    height: 250px;
+  }
+
+  /* About */
+  .about-content {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 180px;
+    height: 180px;
+  }
+
+  /* Skills */
+  .skills-list {
+    gap: 30px;
+  }
+
+  .skill-item img {
+    width: 70px;
+    height: 70px;
+  }
+
+  /* Works */
+  .works-list {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  /* Contact */
+  .contact-text {
+    font-size: 16px;
+  }
+}
